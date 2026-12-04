@@ -1,0 +1,22 @@
+# Secrets
+.env
+.env.local
+.env.*.local
+
+# Build output
+backend/target/
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Runtime data: Locatan cache
+backend/cache
+
+# Local tooling and notes
+.claude/
+.entire/
+CLAUDE.md
+AGENTS.md
+.vscode/
+.idea/
+.DS_Store
